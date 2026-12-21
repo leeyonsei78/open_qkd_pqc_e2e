@@ -1,0 +1,6 @@
+# M0 scaffold: the KME simulator itself is pure standard library.
+# Test tooling:
+pytest>=8.0
+
+# M1+ (Hybrid Key Broker: native ML-KEM-768 via `cryptography`; SoftHSM2 via PKCS#11):
+cryptography>=46.0

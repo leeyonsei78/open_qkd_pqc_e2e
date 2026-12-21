@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local experiment outputs (raw runs are sealed separately under paper/artifacts/)
+runlogs/
+*.log
+.DS_Store
+Thumbs.db
