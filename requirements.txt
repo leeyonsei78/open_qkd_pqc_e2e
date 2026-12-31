@@ -4,3 +4,5 @@ pytest>=8.0
 
 # M1+ (Hybrid Key Broker: native ML-KEM-768 via `cryptography`; SoftHSM2 via PKCS#11):
 cryptography>=46.0
+# M1 optional fallback / cross-check: pure-Python ML-KEM-768 (FIPS 203)
+kyber-py>=1.2.0
