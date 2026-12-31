@@ -1,0 +1,989 @@
+{
+  "checks": {
+    "all_passed": true,
+    "deterministic_invariants_all_passed": true,
+    "fault_and_tamper_all_passed": true
+  },
+  "deterministic_invariants": {
+    "all_passed": true,
+    "checks_passed": 80,
+    "checks_total": 80,
+    "rows": [
+      {
+        "envelope_bytes": 760,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "classic_rsa_aes",
+        "overhead_bytes": 504,
+        "overhead_pct": 196.875,
+        "payload_sha256": "6664cd79f5969da6c71269b6073b291c7029593a3ff70e58abd8fe7bd38af48b",
+        "payload_size": 256,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 760,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 198,
+          "kem_ciphertext_bytes": 0,
+          "overhead_bytes": 504,
+          "payload_ciphertext_bytes": 256,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 760,
+          "wrap_nonce_bytes": 0,
+          "wrapped_key_bytes": 256
+        }
+      },
+      {
+        "envelope_bytes": 1643,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "pqc_only",
+        "overhead_bytes": 1387,
+        "overhead_pct": 541.796875,
+        "payload_sha256": "6664cd79f5969da6c71269b6073b291c7029593a3ff70e58abd8fe7bd38af48b",
+        "payload_size": 256,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 1643,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 189,
+          "kem_ciphertext_bytes": 1088,
+          "overhead_bytes": 1387,
+          "payload_ciphertext_bytes": 256,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 1643,
+          "wrap_nonce_bytes": 12,
+          "wrapped_key_bytes": 48
+        }
+      },
+      {
+        "envelope_bytes": 603,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "qkd014_only",
+        "overhead_bytes": 347,
+        "overhead_pct": 135.546875,
+        "payload_sha256": "6664cd79f5969da6c71269b6073b291c7029593a3ff70e58abd8fe7bd38af48b",
+        "payload_size": 256,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 603,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 237,
+          "kem_ciphertext_bytes": 0,
+          "overhead_bytes": 347,
+          "payload_ciphertext_bytes": 256,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 603,
+          "wrap_nonce_bytes": 12,
+          "wrapped_key_bytes": 48
+        }
+      },
+      {
+        "envelope_bytes": 1705,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "hybrid_qkd_pqc",
+        "overhead_bytes": 1449,
+        "overhead_pct": 566.015625,
+        "payload_sha256": "6664cd79f5969da6c71269b6073b291c7029593a3ff70e58abd8fe7bd38af48b",
+        "payload_size": 256,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 1705,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 251,
+          "kem_ciphertext_bytes": 1088,
+          "overhead_bytes": 1449,
+          "payload_ciphertext_bytes": 256,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 1705,
+          "wrap_nonce_bytes": 12,
+          "wrapped_key_bytes": 48
+        }
+      },
+      {
+        "envelope_bytes": 1528,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "classic_rsa_aes",
+        "overhead_bytes": 504,
+        "overhead_pct": 49.21875,
+        "payload_sha256": "77ac5c3aed26deef5d6b8c1cd70e33e101d4262b2719668d0e213a4a4496a654",
+        "payload_size": 1024,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 1528,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 198,
+          "kem_ciphertext_bytes": 0,
+          "overhead_bytes": 504,
+          "payload_ciphertext_bytes": 1024,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 1528,
+          "wrap_nonce_bytes": 0,
+          "wrapped_key_bytes": 256
+        }
+      },
+      {
+        "envelope_bytes": 2411,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "pqc_only",
+        "overhead_bytes": 1387,
+        "overhead_pct": 135.449219,
+        "payload_sha256": "77ac5c3aed26deef5d6b8c1cd70e33e101d4262b2719668d0e213a4a4496a654",
+        "payload_size": 1024,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 2411,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 189,
+          "kem_ciphertext_bytes": 1088,
+          "overhead_bytes": 1387,
+          "payload_ciphertext_bytes": 1024,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 2411,
+          "wrap_nonce_bytes": 12,
+          "wrapped_key_bytes": 48
+        }
+      },
+      {
+        "envelope_bytes": 1371,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "qkd014_only",
+        "overhead_bytes": 347,
+        "overhead_pct": 33.886719,
+        "payload_sha256": "77ac5c3aed26deef5d6b8c1cd70e33e101d4262b2719668d0e213a4a4496a654",
+        "payload_size": 1024,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 1371,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 237,
+          "kem_ciphertext_bytes": 0,
+          "overhead_bytes": 347,
+          "payload_ciphertext_bytes": 1024,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 1371,
+          "wrap_nonce_bytes": 12,
+          "wrapped_key_bytes": 48
+        }
+      },
+      {
+        "envelope_bytes": 2473,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "hybrid_qkd_pqc",
+        "overhead_bytes": 1449,
+        "overhead_pct": 141.503906,
+        "payload_sha256": "77ac5c3aed26deef5d6b8c1cd70e33e101d4262b2719668d0e213a4a4496a654",
+        "payload_size": 1024,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 2473,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 251,
+          "kem_ciphertext_bytes": 1088,
+          "overhead_bytes": 1449,
+          "payload_ciphertext_bytes": 1024,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 2473,
+          "wrap_nonce_bytes": 12,
+          "wrapped_key_bytes": 48
+        }
+      },
+      {
+        "envelope_bytes": 16888,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "classic_rsa_aes",
+        "overhead_bytes": 504,
+        "overhead_pct": 3.076172,
+        "payload_sha256": "e8cf3ae0ef3af1f2303a36acca0e305ed2b5b7d434b7ad10548bf52fdf10dd7f",
+        "payload_size": 16384,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 16888,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 198,
+          "kem_ciphertext_bytes": 0,
+          "overhead_bytes": 504,
+          "payload_ciphertext_bytes": 16384,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 16888,
+          "wrap_nonce_bytes": 0,
+          "wrapped_key_bytes": 256
+        }
+      },
+      {
+        "envelope_bytes": 17771,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "pqc_only",
+        "overhead_bytes": 1387,
+        "overhead_pct": 8.465576,
+        "payload_sha256": "e8cf3ae0ef3af1f2303a36acca0e305ed2b5b7d434b7ad10548bf52fdf10dd7f",
+        "payload_size": 16384,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 17771,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 189,
+          "kem_ciphertext_bytes": 1088,
+          "overhead_bytes": 1387,
+          "payload_ciphertext_bytes": 16384,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 17771,
+          "wrap_nonce_bytes": 12,
+          "wrapped_key_bytes": 48
+        }
+      },
+      {
+        "envelope_bytes": 16731,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "qkd014_only",
+        "overhead_bytes": 347,
+        "overhead_pct": 2.11792,
+        "payload_sha256": "e8cf3ae0ef3af1f2303a36acca0e305ed2b5b7d434b7ad10548bf52fdf10dd7f",
+        "payload_size": 16384,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 16731,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 237,
+          "kem_ciphertext_bytes": 0,
+          "overhead_bytes": 347,
+          "payload_ciphertext_bytes": 16384,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 16731,
+          "wrap_nonce_bytes": 12,
+          "wrapped_key_bytes": 48
+        }
+      },
+      {
+        "envelope_bytes": 17833,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "hybrid_qkd_pqc",
+        "overhead_bytes": 1449,
+        "overhead_pct": 8.843994,
+        "payload_sha256": "e8cf3ae0ef3af1f2303a36acca0e305ed2b5b7d434b7ad10548bf52fdf10dd7f",
+        "payload_size": 16384,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 17833,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 251,
+          "kem_ciphertext_bytes": 1088,
+          "overhead_bytes": 1449,
+          "payload_ciphertext_bytes": 16384,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 17833,
+          "wrap_nonce_bytes": 12,
+          "wrapped_key_bytes": 48
+        }
+      },
+      {
+        "envelope_bytes": 66040,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "classic_rsa_aes",
+        "overhead_bytes": 504,
+        "overhead_pct": 0.769043,
+        "payload_sha256": "50eb8acd85ea1ddf16dd24588ee28d082f9a50e2e7b01b06aa40706905757bc1",
+        "payload_size": 65536,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 66040,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 198,
+          "kem_ciphertext_bytes": 0,
+          "overhead_bytes": 504,
+          "payload_ciphertext_bytes": 65536,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 66040,
+          "wrap_nonce_bytes": 0,
+          "wrapped_key_bytes": 256
+        }
+      },
+      {
+        "envelope_bytes": 66923,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "pqc_only",
+        "overhead_bytes": 1387,
+        "overhead_pct": 2.116394,
+        "payload_sha256": "50eb8acd85ea1ddf16dd24588ee28d082f9a50e2e7b01b06aa40706905757bc1",
+        "payload_size": 65536,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 66923,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 189,
+          "kem_ciphertext_bytes": 1088,
+          "overhead_bytes": 1387,
+          "payload_ciphertext_bytes": 65536,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 66923,
+          "wrap_nonce_bytes": 12,
+          "wrapped_key_bytes": 48
+        }
+      },
+      {
+        "envelope_bytes": 65883,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "qkd014_only",
+        "overhead_bytes": 347,
+        "overhead_pct": 0.52948,
+        "payload_sha256": "50eb8acd85ea1ddf16dd24588ee28d082f9a50e2e7b01b06aa40706905757bc1",
+        "payload_size": 65536,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 65883,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 237,
+          "kem_ciphertext_bytes": 0,
+          "overhead_bytes": 347,
+          "payload_ciphertext_bytes": 65536,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 65883,
+          "wrap_nonce_bytes": 12,
+          "wrapped_key_bytes": 48
+        }
+      },
+      {
+        "envelope_bytes": 66985,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "hybrid_qkd_pqc",
+        "overhead_bytes": 1449,
+        "overhead_pct": 2.210999,
+        "payload_sha256": "50eb8acd85ea1ddf16dd24588ee28d082f9a50e2e7b01b06aa40706905757bc1",
+        "payload_size": 65536,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 66985,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 251,
+          "kem_ciphertext_bytes": 1088,
+          "overhead_bytes": 1449,
+          "payload_ciphertext_bytes": 65536,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 66985,
+          "wrap_nonce_bytes": 12,
+          "wrapped_key_bytes": 48
+        }
+      },
+      {
+        "envelope_bytes": 1049080,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "classic_rsa_aes",
+        "overhead_bytes": 504,
+        "overhead_pct": 0.048065,
+        "payload_sha256": "85ea4b0119e27de9159738c5d0b98ba3fcd87740422db2f5c1585c27eb6efba1",
+        "payload_size": 1048576,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 1049080,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 198,
+          "kem_ciphertext_bytes": 0,
+          "overhead_bytes": 504,
+          "payload_ciphertext_bytes": 1048576,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 1049080,
+          "wrap_nonce_bytes": 0,
+          "wrapped_key_bytes": 256
+        }
+      },
+      {
+        "envelope_bytes": 1049963,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "pqc_only",
+        "overhead_bytes": 1387,
+        "overhead_pct": 0.132275,
+        "payload_sha256": "85ea4b0119e27de9159738c5d0b98ba3fcd87740422db2f5c1585c27eb6efba1",
+        "payload_size": 1048576,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 1049963,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 189,
+          "kem_ciphertext_bytes": 1088,
+          "overhead_bytes": 1387,
+          "payload_ciphertext_bytes": 1048576,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 1049963,
+          "wrap_nonce_bytes": 12,
+          "wrapped_key_bytes": 48
+        }
+      },
+      {
+        "envelope_bytes": 1048923,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "qkd014_only",
+        "overhead_bytes": 347,
+        "overhead_pct": 0.033092,
+        "payload_sha256": "85ea4b0119e27de9159738c5d0b98ba3fcd87740422db2f5c1585c27eb6efba1",
+        "payload_size": 1048576,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 1048923,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 237,
+          "kem_ciphertext_bytes": 0,
+          "overhead_bytes": 347,
+          "payload_ciphertext_bytes": 1048576,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 1048923,
+          "wrap_nonce_bytes": 12,
+          "wrapped_key_bytes": 48
+        }
+      },
+      {
+        "envelope_bytes": 1050025,
+        "envelope_size_accounting_ok": true,
+        "kdf_context_binding_ok": true,
+        "key_id_binding_ok": true,
+        "mode": "hybrid_qkd_pqc",
+        "overhead_bytes": 1449,
+        "overhead_pct": 0.138187,
+        "payload_sha256": "85ea4b0119e27de9159738c5d0b98ba3fcd87740422db2f5c1585c27eb6efba1",
+        "payload_size": 1048576,
+        "roundtrip_ok": true,
+        "size_accounting": {
+          "envelope_bytes": 1050025,
+          "framing_bytes": 22,
+          "gcm_tag_bytes": 16,
+          "header_bytes": 251,
+          "kem_ciphertext_bytes": 1088,
+          "overhead_bytes": 1449,
+          "payload_ciphertext_bytes": 1048576,
+          "payload_nonce_bytes": 12,
+          "total_accounted_bytes": 1050025,
+          "wrap_nonce_bytes": 12,
+          "wrapped_key_bytes": 48
+        }
+      }
+    ]
+  },
+  "fault_and_tamper": {
+    "qkd_degradation": {
+      "cases": [
+        {
+          "expected": "fail_closed",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "fail_closed",
+          "pass": true,
+          "policy": "fail_closed",
+          "reason": "qkd_insufficient_keys",
+          "scenario": "qkd_key_exhaustion"
+        },
+        {
+          "expected": "fallback_pqc_only",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "fallback_pqc_only",
+          "pass": true,
+          "policy": "graceful_failover",
+          "reason": "qkd_insufficient_keys",
+          "scenario": "qkd_key_exhaustion"
+        },
+        {
+          "expected": "fail_closed",
+          "mode": "qkd014_only",
+          "observed": "fail_closed",
+          "pass": true,
+          "policy": "fail_closed",
+          "reason": "qkd_insufficient_keys",
+          "scenario": "qkd_key_exhaustion"
+        },
+        {
+          "expected": "fail_closed_no_fallback",
+          "mode": "qkd014_only",
+          "observed": "fail_closed_no_fallback",
+          "pass": true,
+          "policy": "graceful_failover",
+          "reason": "qkd_insufficient_keys",
+          "scenario": "qkd_key_exhaustion"
+        },
+        {
+          "expected": "fallback_pqc_only",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "fallback_pqc_only",
+          "pass": true,
+          "policy": "graceful_failover",
+          "reason": "qkd_kme_outage",
+          "scenario": "kme_outage"
+        },
+        {
+          "expected": "fail_closed",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "fail_closed",
+          "pass": true,
+          "policy": "fail_closed",
+          "reason": "qkd_kme_outage",
+          "scenario": "kme_outage"
+        },
+        {
+          "expected": "fail_closed",
+          "mode": "qkd014_only",
+          "observed": "fail_closed",
+          "pass": true,
+          "policy": "fail_closed",
+          "reason": "qkd_kme_outage",
+          "scenario": "kme_outage"
+        },
+        {
+          "expected": "fail_closed_no_fallback",
+          "mode": "qkd014_only",
+          "observed": "fail_closed_no_fallback",
+          "pass": true,
+          "policy": "graceful_failover",
+          "reason": "qkd_kme_outage",
+          "scenario": "kme_outage"
+        },
+        {
+          "expected": "success_pqc_unaffected",
+          "mode": "pqc_only",
+          "observed": "success_pqc_unaffected",
+          "pass": true,
+          "policy": "fail_closed",
+          "reason": "qkd_independent",
+          "scenario": "kme_outage"
+        },
+        {
+          "expected": "success_classic_unaffected",
+          "mode": "classic_rsa_aes",
+          "observed": "success_classic_unaffected",
+          "pass": true,
+          "policy": "fail_closed",
+          "reason": "qkd_independent",
+          "scenario": "kme_outage"
+        },
+        {
+          "expected": "success_qkd",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "success_qkd",
+          "pass": true,
+          "policy": "fail_closed",
+          "reason": "qkd_ok",
+          "scenario": "kme_outage_recovery"
+        },
+        {
+          "expected": "success_then_fail_closed",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "success_then_fail_closed",
+          "pass": true,
+          "policy": "fail_closed",
+          "reason": "qkd_insufficient_keys",
+          "scenario": "link_down_buffer_drain"
+        },
+        {
+          "expected": "success_then_fallback_pqc_only",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "success_then_fallback_pqc_only",
+          "pass": true,
+          "policy": "graceful_failover",
+          "reason": "qkd_insufficient_keys",
+          "scenario": "link_down_buffer_drain"
+        }
+      ],
+      "failed": 0,
+      "passed": 13,
+      "total": 13
+    },
+    "summary": {
+      "all_passed": true,
+      "fault_passed": 13,
+      "fault_total": 13,
+      "tamper_passed": 38,
+      "tamper_total": 38
+    },
+    "tamper_fail_closed": {
+      "cases": [
+        {
+          "case": "corrupted_payload_ciphertext",
+          "expected": "fail_closed",
+          "mode": "classic_rsa_aes",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "corrupted_wrapped_key",
+          "expected": "fail_closed",
+          "mode": "classic_rsa_aes",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "truncated_envelope",
+          "expected": "fail_closed",
+          "mode": "classic_rsa_aes",
+          "observed": "EnvelopeFormatError",
+          "pass": true
+        },
+        {
+          "case": "trailing_bytes",
+          "expected": "fail_closed",
+          "mode": "classic_rsa_aes",
+          "observed": "EnvelopeFormatError",
+          "pass": true
+        },
+        {
+          "case": "expected_context_mismatch",
+          "expected": "fail_closed",
+          "mode": "classic_rsa_aes",
+          "observed": "ContextBindingError",
+          "pass": true
+        },
+        {
+          "case": "expected_key_id_mismatch",
+          "expected": "fail_closed",
+          "mode": "classic_rsa_aes",
+          "observed": "KeyBindingError",
+          "pass": true
+        },
+        {
+          "case": "tampered_header_context",
+          "expected": "fail_closed",
+          "mode": "classic_rsa_aes",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "tampered_header_grade",
+          "expected": "fail_closed",
+          "mode": "classic_rsa_aes",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "corrupted_payload_ciphertext",
+          "expected": "fail_closed",
+          "mode": "pqc_only",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "corrupted_wrapped_key",
+          "expected": "fail_closed",
+          "mode": "pqc_only",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "truncated_envelope",
+          "expected": "fail_closed",
+          "mode": "pqc_only",
+          "observed": "EnvelopeFormatError",
+          "pass": true
+        },
+        {
+          "case": "trailing_bytes",
+          "expected": "fail_closed",
+          "mode": "pqc_only",
+          "observed": "EnvelopeFormatError",
+          "pass": true
+        },
+        {
+          "case": "expected_context_mismatch",
+          "expected": "fail_closed",
+          "mode": "pqc_only",
+          "observed": "ContextBindingError",
+          "pass": true
+        },
+        {
+          "case": "expected_key_id_mismatch",
+          "expected": "fail_closed",
+          "mode": "pqc_only",
+          "observed": "KeyBindingError",
+          "pass": true
+        },
+        {
+          "case": "tampered_header_context",
+          "expected": "fail_closed",
+          "mode": "pqc_only",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "tampered_header_grade",
+          "expected": "fail_closed",
+          "mode": "pqc_only",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "tampered_kem_ciphertext",
+          "expected": "fail_closed",
+          "mode": "pqc_only",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "corrupted_payload_ciphertext",
+          "expected": "fail_closed",
+          "mode": "qkd014_only",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "corrupted_wrapped_key",
+          "expected": "fail_closed",
+          "mode": "qkd014_only",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "truncated_envelope",
+          "expected": "fail_closed",
+          "mode": "qkd014_only",
+          "observed": "EnvelopeFormatError",
+          "pass": true
+        },
+        {
+          "case": "trailing_bytes",
+          "expected": "fail_closed",
+          "mode": "qkd014_only",
+          "observed": "EnvelopeFormatError",
+          "pass": true
+        },
+        {
+          "case": "expected_context_mismatch",
+          "expected": "fail_closed",
+          "mode": "qkd014_only",
+          "observed": "ContextBindingError",
+          "pass": true
+        },
+        {
+          "case": "expected_key_id_mismatch",
+          "expected": "fail_closed",
+          "mode": "qkd014_only",
+          "observed": "KeyBindingError",
+          "pass": true
+        },
+        {
+          "case": "tampered_header_context",
+          "expected": "fail_closed",
+          "mode": "qkd014_only",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "tampered_header_grade",
+          "expected": "fail_closed",
+          "mode": "qkd014_only",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "wrong_key_id_unknown",
+          "expected": "fail_closed",
+          "mode": "qkd014_only",
+          "observed": "QKDUnavailableError",
+          "pass": true
+        },
+        {
+          "case": "swapped_key_id_valid",
+          "expected": "fail_closed",
+          "mode": "qkd014_only",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "corrupted_payload_ciphertext",
+          "expected": "fail_closed",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "corrupted_wrapped_key",
+          "expected": "fail_closed",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "truncated_envelope",
+          "expected": "fail_closed",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "EnvelopeFormatError",
+          "pass": true
+        },
+        {
+          "case": "trailing_bytes",
+          "expected": "fail_closed",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "EnvelopeFormatError",
+          "pass": true
+        },
+        {
+          "case": "expected_context_mismatch",
+          "expected": "fail_closed",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "ContextBindingError",
+          "pass": true
+        },
+        {
+          "case": "expected_key_id_mismatch",
+          "expected": "fail_closed",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "KeyBindingError",
+          "pass": true
+        },
+        {
+          "case": "tampered_header_context",
+          "expected": "fail_closed",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "tampered_header_grade",
+          "expected": "fail_closed",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "tampered_kem_ciphertext",
+          "expected": "fail_closed",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "DecryptionError",
+          "pass": true
+        },
+        {
+          "case": "wrong_key_id_unknown",
+          "expected": "fail_closed",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "QKDUnavailableError",
+          "pass": true
+        },
+        {
+          "case": "swapped_key_id_valid",
+          "expected": "fail_closed",
+          "mode": "hybrid_qkd_pqc",
+          "observed": "DecryptionError",
+          "pass": true
+        }
+      ],
+      "failed": 0,
+      "passed": 38,
+      "total": 38
+    }
+  },
+  "parameters": {
+    "context": "open_qkd_pqc_e2e/m1/bench",
+    "grade": "G1",
+    "modes": [
+      "classic_rsa_aes",
+      "pqc_only",
+      "qkd014_only",
+      "hybrid_qkd_pqc"
+    ],
+    "non_qkd_modes": [
+      "classic_rsa_aes",
+      "pqc_only"
+    ],
+    "payload_sizes": [
+      256,
+      1024,
+      16384,
+      65536,
+      1048576
+    ],
+    "qkd_latencies_ms": [
+      0.0,
+      1.0,
+      5.0,
+      20.0,
+      50.0
+    ],
+    "qkd_modes": [
+      "qkd014_only",
+      "hybrid_qkd_pqc"
+    ],
+    "qkd_simulated_latency_note": "qkd_latencies_ms is injected per standard ETSI GS QKD 014 HTTP request (enc_keys or dec_keys) as KMEConfig.latency_ms in the simulator. Each QKD-bearing envelope performs two requests (master enc_keys + slave dec_keys), so its simulated REST delay is 2 x qkd_rtt_ms. Non-QKD baselines are independent of QKD latency and run once (qkd_rtt_ms=null).",
+    "repeats": 50
+  },
+  "payload_factory": {
+    "payload_sha256_repeat0": {
+      "1024": "819614cb0395b2466c23344f86299fe48101712ebdb41dcb8aee1623a71d8444",
+      "1048576": "a900253a146f4a0781ef25434292b11962ec0b7859bab4414529ae1cc43e09cb",
+      "16384": "2674b94041ee3bcc0e54ca11f015a4ebfb3d620c6b98218ec05065e59649ada6",
+      "256": "79b405e9535ccd3fc33595a63993d99b56ceb1521dfe30ed2e0a511255a1bc4d",
+      "65536": "394b1ef967fdd29faf0d77a135e3bcf228312fc521fd1d0339d6bd2b3504a4b2"
+    },
+    "rule": "SHAKE-256(UTF8(f'{seed}|matrix|{size}|{repeat}')).digest(size); repeat index starts at 0"
+  },
+  "profile": "full",
+  "qkd_pool_plan": {
+    "expected_pool_remaining_per_latency_server": 64,
+    "initial_keys_per_latency_server": 564,
+    "keys_consumed_per_qkd_envelope": 1,
+    "keys_retrieved_per_qkd_envelope": 1,
+    "matrix_cells": 60,
+    "max_key_count_per_latency_server": 1024,
+    "non_qkd_modes": [
+      "classic_rsa_aes",
+      "pqc_only"
+    ],
+    "non_qkd_operations_total": 500,
+    "normal_matrix_exhaustion_expected": false,
+    "qkd_modes": [
+      "qkd014_only",
+      "hybrid_qkd_pqc"
+    ],
+    "qkd_operations_per_latency_level": 500,
+    "qkd_operations_total": 2500,
+    "qkd_requests_per_envelope": 2,
+    "total_operations": 3000
+  },
+  "schema": "open_qkd_pqc_e2e/m1_deterministic/v1",
+  "seed": 20261231
+}
